@@ -1,7 +1,13 @@
 {
+  "categories": [
+    "climate.thermostats_heating"
+  ],
   "codeowners": [
     "@zxdavb",
     "@madcowGit"
+  ],
+  "connectivity": [
+    "cloud"
   ],
   "documentation": "https://github.com/madcowGit/evohome_cc1",
   "domain": "evohome_cc1",
@@ -13,7 +19,7 @@
   "name": "evohome_cc1 (custom_component)",
   "quality_scale": "legacy",
   "requirements": [
-    "evohome-async==2.1.0"
+    "evohome-async==3.1.0"
   ],
   "version": "0.0.1"
 }
