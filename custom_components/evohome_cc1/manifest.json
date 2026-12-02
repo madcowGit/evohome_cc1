@@ -19,7 +19,7 @@
   "name": "evohome_cc1 (custom_component)",
   "quality_scale": "legacy",
   "requirements": [
-    "evohome-async==3.1.0"
+    "evohome-async==3.4.0"
   ],
   "version": "0.0.1"
 }
